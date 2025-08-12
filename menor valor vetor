@@ -1,0 +1,13 @@
+int questaoB(){
+ int vetor[4];  
+    int k, i;  
+    printf("Digite 4 numeros inteiros:\n");
+    for (int i = 0; i < 4; i++) {
+        scanf("%d", &vetor[i]);  
+    }
+    
+     k = vetor[0] + vetor[1] + vetor[2] + vetor[3];
+     
+    printf("%d\n", k);  
+    return 0;  
+}   
